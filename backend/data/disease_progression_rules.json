@@ -1,0 +1,34 @@
+{
+  "Low": {
+    "severity_after_10_days": "Mild",
+    "yield_loss": "Less than 5%",
+    "recommended_action": [
+      "Continue regular monitoring",
+      "Maintain proper irrigation",
+      "Apply preventive bio-fungicides if needed"
+    ]
+  },
+
+  "Medium": {
+    "severity_after_10_days": "Moderate",
+    "yield_loss": "10 to 20 percent",
+    "recommended_action": [
+      "Increase field monitoring frequency",
+      "Apply recommended fungicides",
+      "Improve drainage and air circulation",
+      "Remove early infected plant parts"
+    ]
+  },
+
+  "High": {
+    "severity_after_10_days": "Severe",
+    "yield_loss": "30 to 50 percent",
+    "recommended_action": [
+      "Immediate disease management required",
+      "Apply systemic fungicides urgently",
+      "Isolate or remove heavily infected plants",
+      "Avoid irrigation during high humidity",
+      "Consult agricultural extension services"
+    ]
+  }
+}

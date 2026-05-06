@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #eaeded;
+}
+
+/* Navbar */
+.navbar {
+    background: #131921;
+    padding: 15px 30px;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo {
+    color: #febd69;
+}
+
+/* App Layout */
+.app-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #111;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: #ffd814;
+    border: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+button:hover {
+    background: #f7ca00;
+}
+
+/* Results */
+.result {
+    margin-top: 15px;
+    background: #f7fafa;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 14px;
+}

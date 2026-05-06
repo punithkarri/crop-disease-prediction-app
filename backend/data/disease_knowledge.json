@@ -1,0 +1,71 @@
+{
+  "Apple___Apple_scab": {
+    "cause": "Fungal infection caused by Venturia inaequalis, promoted by cool and wet conditions.",
+    "cure": [
+      "Remove and destroy infected leaves and fruits.",
+      "Apply recommended fungicides at early stages.",
+      "Prune trees to improve air circulation."
+    ],
+    "prevention": [
+      "Avoid overhead irrigation.",
+      "Use resistant apple varieties.",
+      "Regularly monitor humidity and rainfall."
+    ]
+  },
+
+  "Apple___Black_rot": {
+    "cause": "Fungal disease caused by Botryosphaeria obtusa, commonly occurring in poorly maintained orchards.",
+    "cure": [
+      "Prune infected branches immediately.",
+      "Apply fungicides during early infection stages.",
+      "Remove mummified fruits from trees and soil."
+    ],
+    "prevention": [
+      "Maintain orchard cleanliness.",
+      "Reduce plant stress through proper irrigation.",
+      "Ensure balanced fertilization."
+    ]
+  },
+
+  "Tomato___Early_blight": {
+    "cause": "Fungal infection caused by Alternaria solani, favored by warm and humid environmental conditions.",
+    "cure": [
+      "Remove infected leaves promptly.",
+      "Apply fungicides containing chlorothalonil.",
+      "Improve air circulation between plants."
+    ],
+    "prevention": [
+      "Use mulch to prevent soil splashing.",
+      "Practice crop rotation.",
+      "Avoid wetting leaves during irrigation."
+    ]
+  },
+
+  "Tomato___Late_blight": {
+    "cause": "Late blight is caused by Phytophthora infestans and spreads rapidly under cool, wet, and humid conditions.",
+    "cure": [
+      "Destroy infected plants immediately.",
+      "Apply systemic fungicides as recommended.",
+      "Avoid working in fields during wet conditions."
+    ],
+    "prevention": [
+      "Use certified disease-free seeds.",
+      "Monitor weather forecasts regularly.",
+      "Maintain proper plant spacing."
+    ]
+  },
+
+  "Potato___Late_blight": {
+    "cause": "Late blight is caused by the pathogen Phytophthora infestans and can destroy crops rapidly in moist and cool climates.",
+    "cure": [
+      "Remove and destroy infected plants immediately.",
+      "Apply fungicides such as mancozeb or metalaxyl.",
+      "Avoid overhead irrigation during high humidity."
+    ],
+    "prevention": [
+      "Use certified disease-free seed potatoes.",
+      "Ensure proper field drainage.",
+      "Apply preventive fungicides during favorable conditions."
+    ]
+  }
+}

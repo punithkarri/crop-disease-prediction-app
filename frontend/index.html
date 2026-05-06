@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Crop Disease Monitoring</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top Navbar -->
+<div class="navbar">
+    <div class="logo">🌱 AgroAI</div>
+</div>
+
+<div class="app-container">
+
+    <!-- CARD 1 -->
+    <div class="card">
+        <h2>Upload Leaf Image</h2>
+        <input type="file" id="imageInput">
+        <button onclick="predictCurrent()">Detect Disease</button>
+        <div id="currentResult" class="result"></div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+        <h2>Enter Sensor Data</h2>
+
+        <input type="number" id="soil" placeholder="Soil Moisture (%)">
+        <input type="number" id="temp" placeholder="Temperature (°C)">
+        <input type="number" id="humidity" placeholder="Humidity (%)">
+        <input type="number" step="0.01" id="chl" placeholder="Chlorophyll Index">
+
+        <button onclick="predictFuture()">Predict 10-Day Risk</button>
+        <div id="futureResult" class="result"></div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+        <h2>Disease Progression</h2>
+        <button onclick="simulate()">Simulate Yield Loss</button>
+        <div id="simulationResult" class="result"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
