@@ -2,47 +2,47 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>AI Crop Disease Monitoring</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroAI — Crop Disease Prediction & Risk Monitoring</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="navbar">
+    <div class="logo">AgroAI — Crop Disease Prediction</div>
+    <span id="healthBadge" class="badge badge-loading">Checking backend...</span>
+</header>
 
-<!-- Top Navbar -->
-<div class="navbar">
-    <div class="logo">🌱 AgroAI</div>
-</div>
+<main class="app-container">
+    <section class="card">
+        <h2>1. Upload Leaf Image</h2>
+        <p class="subtitle">Detect crop leaf health and retrieve treatment guidance.</p>
+        <input type="file" id="imageInput" accept="image/png,image/jpeg,image/webp">
+        <button id="detectBtn" type="button" onclick="predictCurrent()">Detect Disease</button>
+        <div id="currentResult" class="result">Upload a leaf image to run analysis.</div>
+    </section>
 
-<div class="app-container">
+    <section class="card">
+        <h2>2. Environmental Risk Forecast</h2>
+        <p class="subtitle">Enter sensor readings to estimate 10-day infection risk.</p>
+        <label for="soil">Soil Moisture (%)</label>
+        <input type="number" id="soil" min="0" max="100" step="1" placeholder="e.g. 60">
+        <label for="temp">Temperature (°C)</label>
+        <input type="number" id="temp" min="-20" max="60" step="0.5" placeholder="e.g. 26">
+        <label for="humidity">Humidity (%)</label>
+        <input type="number" id="humidity" min="0" max="100" step="1" placeholder="e.g. 82">
+        <label for="chl">Chlorophyll Index (0–100)</label>
+        <input type="number" id="chl" min="0" max="100" step="0.1" placeholder="e.g. 38">
+        <button id="futureBtn" type="button" onclick="predictFuture()">Predict 10-Day Risk</button>
+        <div id="futureResult" class="result">Enter environmental values to forecast risk.</div>
+    </section>
 
-    <!-- CARD 1 -->
-    <div class="card">
-        <h2>Upload Leaf Image</h2>
-        <input type="file" id="imageInput">
-        <button onclick="predictCurrent()">Detect Disease</button>
-        <div id="currentResult" class="result"></div>
-    </div>
-
-    <!-- CARD 2 -->
-    <div class="card">
-        <h2>Enter Sensor Data</h2>
-
-        <input type="number" id="soil" placeholder="Soil Moisture (%)">
-        <input type="number" id="temp" placeholder="Temperature (°C)">
-        <input type="number" id="humidity" placeholder="Humidity (%)">
-        <input type="number" step="0.01" id="chl" placeholder="Chlorophyll Index">
-
-        <button onclick="predictFuture()">Predict 10-Day Risk</button>
-        <div id="futureResult" class="result"></div>
-    </div>
-
-    <!-- CARD 3 -->
-    <div class="card">
-        <h2>Disease Progression</h2>
-        <button onclick="simulate()">Simulate Yield Loss</button>
-        <div id="simulationResult" class="result"></div>
-    </div>
-
-</div>
+    <section class="card">
+        <h2>3. Disease Progression Simulation</h2>
+        <p class="subtitle">Estimate expected yield impact and recommended actions.</p>
+        <button id="simBtn" type="button" onclick="simulate()">Simulate Yield Loss</button>
+        <div id="simulationResult" class="result">Run 10-Day Risk prediction first.</div>
+    </section>
+</main>
 
 <script src="script.js"></script>
 </body>
